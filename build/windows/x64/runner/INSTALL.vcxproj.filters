@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="H:\flutter\practice\fire_safety1\build\windows\x64\CMakeFiles\56bab3aa3b70430a126f92c31bc7b256\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EC24CB47-22F9-35F0-BA80-AED021C4C41D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

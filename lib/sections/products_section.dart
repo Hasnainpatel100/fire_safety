@@ -143,7 +143,8 @@ class _ProductCard extends StatelessWidget {
       elevation: 1,
       clipBehavior: Clip.antiAlias,
       child: Padding(
-        padding: const EdgeInsets.all(8.0),
+       // padding: const EdgeInsets.all(8.0),
+        padding: const EdgeInsets.all(32),
         child: Row(
           //crossAxisAlignment: CrossAxisAlignment.stretch,
           crossAxisAlignment: CrossAxisAlignment.center,
